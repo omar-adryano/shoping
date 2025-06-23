@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>معرض سيارات تويوتا</title>
+    <style>
+        body {
+            background-color: #000;
+            color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        h1 {
+            text-align: center;
+            padding: 30px 0;
+            color: #00ffff;
+            font-size: 36px;
+        }
+
+        .gallery {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+            margin: 40px auto;
+            max-width: 900px;
+            padding: 0 15px;
+        }
+
+        .img-box {
+            width: 100%;
+            max-width: 500px;
+            background-color: #111;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 0 12px rgba(0, 255, 255, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .img-box:hover {
+            transform: scale(1.02);
+            box-shadow: 0 0 25px rgba(0, 255, 255, 0.2);
+        }
+
+        .img-box img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-bottom: 1px solid #222;
+        }
+
+        .img-box p {
+            margin: 0;
+            padding: 15px;
+            background-color: #111;
+        }
+
+        .img-box a button {
+            background: linear-gradient(135deg, #00ffff, #005555);
+            color: black;
+            border: none;
+            padding: 12px 18px;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s ease;
+            box-shadow: 0 0 8px rgba(0, 255, 255, 0.3);
+        }
+
+        .img-box a button:hover {
+            background: linear-gradient(135deg, #00ffff, #00bbbb);
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>🚗 Toyota Car Collection</h1>
+
+    <div class="gallery">
+
+        <div class="img-box">
+            <img src="../تيوتا/download (23).jpeg" alt="صورة 1">
+            <p><a href="t1.html"><button>Buy now This car!</button></a></p>
+        </div>
+
+        <div class="img-box">
+            <img src="/تيوتا/download (24).jpeg" alt="صورة 2">
+            <p><a href="t2.html"><button>Buy now This car!</button></a></p>
+        </div>
+
+        <div class="img-box">
+            <img src="/تيوتا/download (25).jpeg" alt="صورة 3">
+            <p><a href="t3.html"><button>Buy now This car!</button></a></p>
+        </div>
+
+        <div class="img-box">
+            <img src="/تيوتا/download (43).jpeg" alt="صورة 4">
+            <p><a href="t4.html"><button>Buy now This car!</button></a></p>
+        </div>
+
+        <div class="img-box">
+            <img src="/تيوتا/download (44).jpeg" alt="صورة 5">
+            <p><a href="t5.html"><button>Buy now This car!</button></a></p>
+        </div>
+
+        <div class="img-box">
+            <img src="/تيوتا/download (45).jpeg" alt="صورة 6">
+            <p><a href="t6.html"><button>Buy now This car!</button></a></p>
+        </div>
+
+        <div class="img-box">
+            <img src="/تيوتا/download (46).jpeg" alt="صورة 7">
+            <p><a href="t7.html"><button>Buy now This car!</button></a></p>
+        </div>
+
+        <div class="img-box">
+            <img src="/تيوتا/download (47).jpeg" alt="صورة 8">
+            <p><a href="t8.html"><button>Buy now This car!</button></a></p>
+        </div>
+
+        <div class="img-box">
+            <img src="/تيوتا/images (10).jpeg" alt="صورة 9">
+            <p><a href="t9.html"><button>Buy now This car!</button></a></p>
+        </div>
+
+        <div class="img-box">
+            <img src="/تيوتا/images (17).jpeg" alt="صورة 10">
+            <p><a href="t10.html"><button>Buy now This car!</button></a></p>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
